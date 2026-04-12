@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx supabase:*)",
+      "Read(//c/Users/Samanyu/Documents/GymFlex//**)",
+      "Read(//c/Users/Samanyu/Documents/GymFlex/supabase//**)",
+      "Bash(mkdir -p /c/Users/Samanyu/Documents/GymFlex/supabase/functions/verify-payment)",
+      "Bash(cp /c/Users/Samanyu/Documents/GymFlex/gymflex-app/supabase/functions/verify-payment/index.ts /c/Users/Samanyu/Documents/GymFlex/supabase/functions/verify-payment/index.ts)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "supabase"
+  ]
+}
